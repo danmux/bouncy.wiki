@@ -19,6 +19,7 @@ Possible stuff...
 
 ## Design.
 
+* Shard on inbound docs, or at the index file level?
 * Rebalancing strategy? 
 * Shard count/size for reasonable rebalances vs not too heavy scatter gather searches
 * Add a time based shard dimension for optimal time range limits (e.g. log searches)
