@@ -15,7 +15,7 @@ Possible stuff...
    https://github.com/dgryski/libchash
    https://github.com/dgryski/go-jump)
    https://github.com/buraksezer/consistent
-
+* Perhaps the advantage of using nats.io as the p2p layer offloads some hard problems, initially, and can decide to embed something equivalent for smaller clusters? 
 
 ## Design.
 
